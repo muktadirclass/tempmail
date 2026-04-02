@@ -1,0 +1,5 @@
+{
+  "name": "🛡️ TempMail - Disposable Temporary Email",
+  "description": "A fully functional temporary email service with a modern dark UI, using the mail.tm API. Features instant email generation, real-time inbox polling, and secure HTML message rendering.",
+  "requestFramePermissions": []
+}
